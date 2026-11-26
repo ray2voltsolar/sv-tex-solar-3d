@@ -26,6 +26,7 @@ jobs:
         run: |
           mkdir -p _site
           cp webapp/index.html _site/
+          cp webapp/favicon.ico webapp/favicon.svg webapp/favicon-32.png webapp/apple-touch-icon.png _site/
           cp -r webapp/css webapp/js _site/
           rm -rf _site/js/analysis/tests
           touch _site/.nojekyll
